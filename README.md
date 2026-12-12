@@ -17,7 +17,7 @@ A platform for sharing, lending and borrowing books, built as a team project for
 **Built with:** React, Node.js, Express, MongoDB
 
 ### [Okanagan Winery Tours](https://github.com/sebcsiz/COSC341-Project)
-An Android app for booking winery tours and tastings in the Okanagan, built as a team project for Human Computer Interaction (COSC 341). Visitors can search wineries, compare tours, book and leave reviews, and winery owners can manage their listings. The idea is a local app that makes booking easier for people visiting the region. I took an active role throughout the project.
+An Android app prototype for booking winery tours and tastings in the Okanagan, built as a team project for Human Computer Interaction (COSC 341). Visitors can search wineries, compare two tours side by side, book with a simulated payment and get a QR code receipt, and winery owners can add, edit and remove tour listings. The idea is a local app that makes booking easier for people visiting the region. I took an active role throughout the project.
 
 **Built with:** Java, Android
 
